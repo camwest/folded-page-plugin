@@ -9,10 +9,10 @@ automatically become a journal entry. This is a journaling aid, not a therapist.
 
 ## Connect
 
-Create an account at [foldedpage.app](https://foldedpage.app), then install the
-plugin and connect its Folded Page connector. Sign in to Folded Page and approve
+Create an account at [foldedpage.app](https://foldedpage.app), then connect
+your journal to your assistant. Sign in to Folded Page and approve
 access to your journal through OAuth. The hosted MCP endpoint is
-`https://foldedpage.app/mcp`; no API key or local server is required.
+[Folded Page MCP](https://foldedpage.app/mcp); no API key or local server is required.
 
 In Claude, connect `folded-page` from the plugin's Connectors tab. Type `/` and
 select the `folded-page` skill to begin; the same skill handles capture,
@@ -23,16 +23,6 @@ and account management happen on the website. The plugin does not process paymen
 
 Folded Page is available to adults aged 18 or older in Canada and the United States.
 You choose which assistant to connect and which entries and reflections to save.
-
-### Private testing in Claude
-
-In Claude web or Desktop, open Customize, select Plugins, then Add and Upload
-plugin. Upload the Claude ZIP supplied for testing. Connect from its Connectors
-tab and use `/folded-page` in a fresh chat. A private test installation does not
-mean the plugin is listed in Claude's public directory.
-
-If an older test connection still appears as `journal`, remove that old custom
-connector and the old test plugin, then re-add the plugin and connect again.
 
 ## Try it
 
@@ -64,12 +54,3 @@ website, or contact [support](https://foldedpage.app/support).
 
 These plugin files are proprietary; see [LICENSE](LICENSE) and the
 [terms of service](https://foldedpage.app/terms).
-
-## Maintaining this repository
-
-The maintainer generates this repository from the private Folded Page source.
-Make changes in that source and export a versioned release. Direct edits here
-will stop the next export until the maintainer reconciles them. The
-`distribution.json` file records the source commit and SHA-256 hashes of the
-distributed files. For problems or suggested changes, contact
-[support](https://foldedpage.app/support).
